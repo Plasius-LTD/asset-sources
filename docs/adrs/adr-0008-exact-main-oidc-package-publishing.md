@@ -1,5 +1,7 @@
 # ADR-0008: Exact-main OIDC package publishing
 
+> Historical registration policy: the stored-credential route is retired. Current releases follow the tokenless publication design and ADR 0011.
+
 - Status: Accepted
 - Date: 2026-07-29
 
