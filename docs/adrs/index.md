@@ -10,3 +10,5 @@
 - [ADR-0008: Exact-main OIDC package publishing](./adr-0008-exact-main-oidc-package-publishing.md)
 - [ADR-0009: Separate display-name and personal-name validation](./adr-0009-separate-display-and-personal-name-validation.md)
 - [ADR-0010: Fail-closed provider source connector boundary](./adr-0010-provider-source-connectors.md)
+
+- [ADR 0011: Tokenless npm publication](adr-0011-tokenless-npm-publication.md)

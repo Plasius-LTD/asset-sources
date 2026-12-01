@@ -4,6 +4,8 @@ All notable changes to `@plasius/asset-sources` are documented here.
 
 ## Unreleased
 
+- Require tokenless GitHub OIDC publication, remove legacy bootstrap credentials and preserve the package-specific build and release checks.
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-11-29).
 
 - **Added**

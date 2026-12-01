@@ -8,17 +8,17 @@ const workflow = readFileSync(
 );
 
 describe("first-publication release boundary", () => {
-  it("keeps the bootstrap explicit, one-time, and separate from normal OIDC", () => {
-    expect(workflow).toContain("bootstrap_first_publish:");
-    expect(workflow).toContain('PACKAGE_VERSION}" != "0.1.0"');
-    expect(workflow).toContain('npm view "${PACKAGE_NAME}" name');
-    expect(workflow).toContain("secrets.NPM_BOOTSTRAP_TOKEN");
-    expect(workflow).toContain("trap cleanup EXIT");
-    expect(workflow).toContain("--ignore-scripts --userconfig");
-    expect(workflow).toContain(
-      "inputs.bootstrap_first_publish != true",
-    );
+  it("permanently retires the explicit bootstrap and retains only OIDC", () => {
+    for (const retired of [
+      "bootstrap_first_publish", 'PACKAGE_VERSION}" != "0.1.0"',
+      'npm view "${PACKAGE_NAME}" name', "secrets.NPM_BOOTSTRAP_TOKEN",
+      "trap cleanup EXIT", "--ignore-scripts --userconfig",
+    ]) expect(workflow).not.toContain(retired);
     expect(workflow).toContain("Publish package through npm OIDC");
-    expect(workflow).not.toMatch(/NODE_AUTH_TOKEN|\bNPM_TOKEN\b/u);
+    expect(workflow).toContain("ACTIONS_ID_TOKEN_REQUEST_URL");
+    expect(workflow).toContain("ACTIONS_ID_TOKEN_REQUEST_TOKEN");
+    expect(workflow).toContain("NPM_CONFIG_USERCONFIG");
+    expect(workflow).toContain("NPM_CONFIG_GLOBALCONFIG");
+    expect(workflow).not.toMatch(/NODE_AUTH_TOKEN|\bNPM_TOKEN\b|NPM_BOOTSTRAP/u);
   });
 });
