@@ -4,6 +4,20 @@ All notable changes to `@plasius/asset-sources` are documented here.
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.1.9] - 2026-12-01
+
 - Require tokenless GitHub OIDC publication, remove legacy bootstrap credentials and preserve the package-specific build and release checks.
 
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-11-29).
@@ -172,3 +186,4 @@ All notable changes to `@plasius/asset-sources` are documented here.
 [0.1.6]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.6
 [0.1.7]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.7
 [0.1.8]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.8
+[0.1.9]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.9
