@@ -4,6 +4,20 @@ All notable changes to `@plasius/asset-sources` are documented here.
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.1.10] - 2026-12-06
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06).
 
 - **Added**
@@ -189,3 +203,4 @@ All notable changes to `@plasius/asset-sources` are documented here.
 [0.1.7]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.7
 [0.1.8]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.8
 [0.1.9]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.9
+[0.1.10]: https://github.com/Plasius-LTD/asset-sources/releases/tag/v0.1.10
